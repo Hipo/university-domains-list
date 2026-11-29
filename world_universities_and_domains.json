@@ -38488,6 +38488,14 @@
     "country": "Italy"
   },
   {
+    "web_pages": ["https://web.unicz.it/"],
+    "name": "Università degli Studi \"Magna Græcia\" di Catanzaro",
+    "alpha_two_code": "IT",
+    "state-province": "Calabria",
+    "domains": ["unicz.it"],
+    "country": "Italy"
+  },
+  {
     "web_pages": ["http://www.uniecampus.it/"],
     "name": "Università eCampus",
     "alpha_two_code": "IT",
@@ -82226,13 +82234,5 @@
     "state-province": "South Carolina",
     "domains": ["sherman.edu"],
     "country": "United States"
-  },
-  {
-    "web_pages": ["https://web.unicz.it/"],
-    "name": "Università \"Magna Græcia\" di Catanzaro",
-    "alpha_two_code": "IT",
-    "state-province": null,
-    "domains": ["unicz.it"],
-    "country": "Italy"
   }
 ]
