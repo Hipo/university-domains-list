@@ -55168,6 +55168,14 @@
     "country": "Philippines"
   },
   {
+    "web_pages": ["https://www.bcu.edu.ph/"],
+    "name": "Baguio Central University",
+    "alpha_two_code": "PH",
+    "state-province": "Cordillera Administrative Region",
+    "domains": ["bcu.edu.ph"],
+    "country": "Philippines"
+  },
+  {
     "web_pages": ["http://www.asp.krakow.pl/"],
     "name": "Fine Arts Academy \"Jan Matejko\" in Cracow",
     "alpha_two_code": "PL",
