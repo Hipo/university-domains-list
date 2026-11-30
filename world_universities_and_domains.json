@@ -62456,6 +62456,22 @@
     "country": "Sri Lanka"
   },
   {
+    "web_pages": ["http://gwu.ac.lk/"],
+    "name": "Gampaha Wickramarachchi University of Indigenous Medicine",
+    "alpha_two_code": "LK",
+    "state-province": "Western Province",
+    "domains": ["gwu.ac.lk"],
+    "country": "Sri Lanka"
+  },
+  {
+    "web_pages": ["https://www.vau.ac.lk/"],
+    "name": "University of Vavuniya",
+    "alpha_two_code": "LK",
+    "state-province": "Nothern Province",
+    "domains": ["vau.ac.lk"],
+    "country": "Sri Lanka"
+  },
+  {
     "web_pages": ["http://www.aau.edu.sd/"],
     "name": "Al-Zaiem Al-Azhari University",
     "alpha_two_code": "SD",
