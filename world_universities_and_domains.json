@@ -25409,6 +25409,14 @@
     "country": "Finland"
   },
   {
+    "web_pages": ["https://www.uef.fi/"],
+    "name": "University of Eastern Finland",
+    "alpha_two_code": "FI",
+    "state-province": null,
+    "domains": ["uef.fi"],
+    "country": "Finland"
+  },
+  {
     "web_pages": ["http://www.uku.fi/"],
     "name": "University of Kuopio",
     "alpha_two_code": "FI",
