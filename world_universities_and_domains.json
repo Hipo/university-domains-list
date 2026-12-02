@@ -38488,6 +38488,14 @@
     "country": "Italy"
   },
   {
+    "web_pages": ["https://web.unicz.it/"],
+    "name": "Università degli Studi \"Magna Græcia\" di Catanzaro",
+    "alpha_two_code": "IT",
+    "state-province": "Calabria",
+    "domains": ["unicz.it"],
+    "country": "Italy"
+  },
+  {
     "web_pages": ["http://www.uniecampus.it/"],
     "name": "Università eCampus",
     "alpha_two_code": "IT",
