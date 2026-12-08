@@ -82258,5 +82258,85 @@
     "state-province": "South Carolina",
     "domains": ["sherman.edu"],
     "country": "United States"
+  },
+  {
+    "name": "Thang Long University",
+    "domains": ["thanglong.edu.vn"],
+    "web_pages": ["https://thanglong.edu.vn/"],
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Hanoi"
+  },
+  {
+    "name": "Thu Dau Mot University",
+    "domains": ["tdmu.edu.vn"],
+    "web_pages": ["https://tdmu.edu.vn/"],
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Ho Chi Minh City"
+  },
+  {
+    "name": "Thuongmai University",
+    "domains": ["tmu.edu.vn"],
+    "web_pages": ["https://tmu.edu.vn/"],
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Hanoi"
+  },
+  {
+    "name": "Tra Vinh University",
+    "domains": ["tvu.edu.vn"],
+    "web_pages": ["https://www.tvu.edu.vn/"],
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Vinh Long"
+  },
+  {
+    "name": "Tan Trao University",
+    "domains": ["tqu.edu.vn", "daihoctantrao.edu.vn"],
+    "web_pages": ["https://daihoctantrao.edu.vn/"],
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Tuyen Quang"
+  },
+  {
+    "name": "Tan Tao University",
+    "domains": ["ttu.edu.vn"],
+    "web_pages": ["https://ttu.edu.vn/"],
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Tay Ninh"
+  },
+  {
+    "name": "Tay Bac University",
+    "domains": ["utb.edu.vn"],
+    "web_pages": ["https://utb.edu.vn/"],
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Son La"
+  },
+  {
+    "name": "Tay Do University",
+    "domains": ["tdu.edu.vn"],
+    "web_pages": ["https://tdu.edu.vn/"],
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Can Tho"
+  },
+  {
+    "name": "Thai Binh University",
+    "domains": ["tbu.edu.vn"],
+    "web_pages": ["https://tbu.edu.vn/"],
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Hung Yen"
+  },
+  {
+    "name": "Thai Binh University of Medicine and Pharmacy",
+    "domains": ["tbump.edu.vn"],
+    "web_pages": ["https://tbump.edu.vn/"],
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Hung Yen"
   }
 ]
