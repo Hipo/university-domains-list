@@ -82212,6 +82212,30 @@
     "country": "Vietnam"
   },
   {
+    "name": "Hanoi Law University",
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": null,
+    "domains": ["hlu.edu.vn"],
+    "web_pages": ["https://en.hlu.edu.vn/"]
+  },
+  {
+    "name": "Hanoi University of Culture",
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Hanoi",
+    "domains": ["huc.edu.vn"],
+    "web_pages": ["https://huc.edu.vn/"]
+  },
+  {
+    "name": "Hanoi University of Public Health",
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Hanoi",
+    "domains": ["huph.edu.vn"],
+    "web_pages": ["https://huph.edu.vn/"]
+  },
+  {
     "name": "Luleå University of Technology",
     "domains": ["ltu.se"],
     "web_pages": ["https://www.ltu.se/"],
