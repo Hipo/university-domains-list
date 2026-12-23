@@ -5012,6 +5012,14 @@
     "country": "United States"
   },
   {
+    "web_pages": ["https://mlc-wels.edu/"],
+    "name": "Martin Luther College",
+    "alpha_two_code": "US",
+    "state-province": "Minnesota",
+    "domains": ["mlc-wels.edu"],
+    "country": "United States"
+  },
+  {
     "web_pages": ["http://www.mbc.edu/"],
     "name": "Mary Baldwin College",
     "alpha_two_code": "US",
