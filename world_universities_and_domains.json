@@ -82266,5 +82266,69 @@
     "state-province": "South Carolina",
     "domains": ["sherman.edu"],
     "country": "United States"
+  },
+  {
+    "name": "University of Austin",
+    "country": "United States",
+    "domains": ["uaustin.org"],
+    "web_pages": ["https://www.uaustin.org/"],
+    "alpha_two_code": "US",
+    "state-province": "Texas"
+  },
+  {
+    "name": "Hong Kong University of Science and Technology (Guangzhou)",
+    "country": "China",
+    "domains": ["hkust-gz.edu.cn"],
+    "web_pages": ["https://www.hkust-gz.edu.cn/"],
+    "alpha_two_code": "CN",
+    "state-province": "Guangdong"
+  },
+  {
+    "name": "Pennsylvania Western University",
+    "country": "United States",
+    "domains": ["pennwest.edu"],
+    "web_pages": ["https://www.pennwest.edu/"],
+    "alpha_two_code": "US",
+    "state-province": "Pennsylvania"
+  },
+  {
+    "name": "Commonwealth University of Pennsylvania",
+    "country": "United States",
+    "domains": ["commonwealthu.edu"],
+    "web_pages": ["https://www.commonwealthu.edu/"],
+    "alpha_two_code": "US",
+    "state-province": "Pennsylvania"
+  },
+  {
+    "name": "VinUniversity",
+    "country": "Viet Nam",
+    "domains": ["vinuni.edu.vn"],
+    "web_pages": ["https://vinuni.edu.vn/"],
+    "alpha_two_code": "VN",
+    "state-province": "Hanoi"
+  },
+  {
+    "name": "Fulbright University Vietnam",
+    "country": "Viet Nam",
+    "domains": ["fulbright.edu.vn"],
+    "web_pages": ["https://fulbright.edu.vn/"],
+    "alpha_two_code": "VN",
+    "state-province": "Ho Chi Minh City"
+  },
+  {
+    "name": "Krea University",
+    "country": "India",
+    "domains": ["krea.edu.in"],
+    "web_pages": ["https://krea.edu.in/"],
+    "alpha_two_code": "IN",
+    "state-province": "Andhra Pradesh"
+  },
+  {
+    "name": "Plaksha University",
+    "country": "India",
+    "domains": ["plaksha.edu.in"],
+    "web_pages": ["https://plaksha.edu.in/"],
+    "alpha_two_code": "IN",
+    "state-province": "Punjab"
   }
 ]
