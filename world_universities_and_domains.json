@@ -82289,7 +82289,7 @@
     "domains": ["ajc.edu.vn"],
     "web_pages": ["https://ajc.edu.vn/"],
     "alpha_two_code": "VN",
-    "state-province": "Hanoi"
+    "state-province": null
   },
   {
     "name": "Academy of Policy and Development",
@@ -82313,7 +82313,7 @@
     "domains": ["tsqkq.edu.vn"],
     "web_pages": ["http://tsqkq.edu.vn/"],
     "alpha_two_code": "VN",
-    "state-province": "Khánh Hòa"
+    "state-province": "Khanh Hoa"
   },
   {
     "name": "An Giang University",
@@ -82345,15 +82345,15 @@
     "domains": ["bafu.edu.vn"],
     "web_pages": ["https://bafu.edu.vn/"],
     "alpha_two_code": "VN",
-    "state-province": "Bắc Ninh"
+    "state-province": "Bac Ninh"
   },
   {
     "name": "Bac Ha International University",
     "country": "Viet Nam",
-    "domains": ["biu.edu.vn", "iubh.edu.vn"],
-    "web_pages": ["https://biu.edu.vn/", "https://iubh.edu.vn/"],
+    "domains": ["iubh.edu.vn"],
+    "web_pages": ["https://iubh.edu.vn/"],
     "alpha_two_code": "VN",
-    "state-province": "Bắc Ninh"
+    "state-province": "Bac Ninh"
   },
   {
     "name": "Bac Lieu University",
@@ -82361,6 +82361,6 @@
     "domains": ["blu.edu.vn"],
     "web_pages": ["https://blu.edu.vn/"],
     "alpha_two_code": "VN",
-    "state-province": "Cà Mau"
+    "state-province": "Ca Mau"
   }
 ]
