@@ -1,21 +1,53 @@
 name: Deploy
 
 on:
-  pull_request_review:
-    types: [submitted]
+  push:
+    branches: [master]
 
 permissions: read-all
 
 jobs:
   deploy:
-    if: >
-      github.event.review.state == 'approved' &&
-      github.event.pull_request.base.ref == 'master'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Refresh hosted API
+        # The hosted API (universities.hipolabs.com) loads the JSON from
+        # master into memory and only reloads it via /update, which is
+        # rate-limited to once every 24 hours.
+        #
+        # Fire-and-forget: /update reloads the data before it replies, which
+        # can take longer than we want to wait, so we only send the request.
+        # A timeout (curl exit 28) counts as sent. Connection errors still
+        # fail the step. No -f, because a rate-limited reply is expected when
+        # several merges land on the same day.
+        run: curl -sS --max-time 10 -o /dev/null http://universities.hipolabs.com/update || [ $? -eq 28 ]
 
-      - name: Deploy
-        run: echo "Deploy steps here"
+  publish-worker:
+    # Publishes the list with the Cloudflare Worker version of the API.
+    runs-on: ubuntu-latest
+    concurrency: publish-worker
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: Hipo/university-domains-list-api
+          path: api
+      - uses: actions/checkout@v7
+        with:
+          # Always the newest list, even if several merges land together.
+          ref: master
+          path: list
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Prepare and test
+        working-directory: api
+        run: |
+          npm ci --ignore-scripts
+          npm run data -- ../list/world_universities_and_domains.json
+          npm test
+      - name: Publish to Cloudflare
+        working-directory: api
+        run: npx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

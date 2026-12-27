@@ -24,6 +24,14 @@
     "state-province": "British Columbia"
   },
   {
+    "name": "Xavier Institute of Engineering",
+    "domains": ["xavier.ac.in"],
+    "web_pages": ["https://www.xavier.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
+  },
+  {
     "name": "Thakur College of Engineering and Technology",
     "country": "India",
     "domains": ["tcetmumbai.in"],
@@ -5001,6 +5009,14 @@
     "alpha_two_code": "US",
     "state-province": null,
     "domains": ["marshall.edu"],
+    "country": "United States"
+  },
+  {
+    "web_pages": ["https://mlc-wels.edu/"],
+    "name": "Martin Luther College",
+    "alpha_two_code": "US",
+    "state-province": "Minnesota",
+    "domains": ["mlc-wels.edu"],
     "country": "United States"
   },
   {
@@ -38480,6 +38496,14 @@
     "country": "Italy"
   },
   {
+    "web_pages": ["https://web.unicz.it/"],
+    "name": "Università degli Studi \"Magna Græcia\" di Catanzaro",
+    "alpha_two_code": "IT",
+    "state-province": "Calabria",
+    "domains": ["unicz.it"],
+    "country": "Italy"
+  },
+  {
     "web_pages": ["http://www.uniecampus.it/"],
     "name": "Università eCampus",
     "alpha_two_code": "IT",
@@ -54264,7 +54288,7 @@
     "country": "Philippines"
   },
   {
-    "web_pages": ["https://www.admu.edu.ph/"],
+    "web_pages": ["http://www.admu.edu.ph/"],
     "name": "Ateneo de Manila University",
     "alpha_two_code": "PH",
     "state-province": null,
@@ -55157,6 +55181,14 @@
     "alpha_two_code": "PH",
     "state-province": "National Capital Region",
     "domains": ["xu.edu.ph"],
+    "country": "Philippines"
+  },
+  {
+    "web_pages": ["https://www.bcu.edu.ph/"],
+    "name": "Baguio Central University",
+    "alpha_two_code": "PH",
+    "state-province": "Cordillera Administrative Region",
+    "domains": ["bcu.edu.ph"],
     "country": "Philippines"
   },
   {
@@ -61256,6 +61288,14 @@
     "country": "Somalia"
   },
   {
+    "web_pages": ["https://hu.edu.so/"],
+    "name": "Hormuud University",
+    "alpha_two_code": "SO",
+    "state-province": "Banaadir",
+    "domains": ["hu.edu.so"],
+    "country": "Somalia"
+  },
+  {
     "web_pages": ["http://maakhiruniversity.net/"],
     "name": "Maakhir University",
     "alpha_two_code": "SO",
@@ -62429,6 +62469,22 @@
     "alpha_two_code": "LK",
     "state-province": "Western Province",
     "domains": ["esoft.academy"],
+    "country": "Sri Lanka"
+  },
+  {
+    "web_pages": ["https://gwu.ac.lk/"],
+    "name": "Gampaha Wickramarachchi University of Indigenous Medicine",
+    "alpha_two_code": "LK",
+    "state-province": "Western Province",
+    "domains": ["gwu.ac.lk"],
+    "country": "Sri Lanka"
+  },
+  {
+    "web_pages": ["https://www.vau.ac.lk/"],
+    "name": "University of Vavuniya",
+    "alpha_two_code": "LK",
+    "state-province": "Northern Province",
+    "domains": ["vau.ac.lk"],
     "country": "Sri Lanka"
   },
   {
@@ -82164,6 +82220,30 @@
     "country": "Vietnam"
   },
   {
+    "name": "Hanoi Law University",
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": null,
+    "domains": ["hlu.edu.vn"],
+    "web_pages": ["https://en.hlu.edu.vn/"]
+  },
+  {
+    "name": "Hanoi University of Culture",
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Hanoi",
+    "domains": ["huc.edu.vn"],
+    "web_pages": ["https://huc.edu.vn/"]
+  },
+  {
+    "name": "Hanoi University of Public Health",
+    "country": "Viet Nam",
+    "alpha_two_code": "VN",
+    "state-province": "Hanoi",
+    "domains": ["huph.edu.vn"],
+    "web_pages": ["https://huph.edu.vn/"]
+  },
+  {
     "name": "Luleå University of Technology",
     "domains": ["ltu.se"],
     "web_pages": ["https://www.ltu.se/"],
@@ -82178,6 +82258,38 @@
     "country": "China",
     "alpha_two_code": "CN",
     "state-province": "Tianjin"
+  },
+  {
+    "web_pages": ["https://lifewest.edu/"],
+    "name": "Life Chiropractic College West",
+    "alpha_two_code": "US",
+    "state-province": "California",
+    "domains": ["lifewest.edu"],
+    "country": "United States"
+  },
+  {
+    "web_pages": ["https://www.palmer.edu/"],
+    "name": "Palmer College of Chiropractic",
+    "alpha_two_code": "US",
+    "state-province": null,
+    "domains": ["palmer.edu"],
+    "country": "United States"
+  },
+  {
+    "web_pages": ["https://www.parker.edu/"],
+    "name": "Parker University",
+    "alpha_two_code": "US",
+    "state-province": "Texas",
+    "domains": ["parker.edu"],
+    "country": "United States"
+  },
+  {
+    "web_pages": ["https://www.sherman.edu/"],
+    "name": "Sherman College of Chiropractic",
+    "alpha_two_code": "US",
+    "state-province": "South Carolina",
+    "domains": ["sherman.edu"],
+    "country": "United States"
   },
   {
     "web_pages": ["https://www.aims.edu.ph/"],
@@ -82223,7 +82335,7 @@
     "web_pages": ["https://lyceum.edu.ph/"],
     "name": "Lyceum-Northwestern University",
     "alpha_two_code": "PH",
-    "state-province": "Ilocos Region",
+    "state-province": "Ilocos",
     "domains": ["lyceum.edu.ph"],
     "country": "Philippines"
   },
