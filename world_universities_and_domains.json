@@ -19321,6 +19321,14 @@
     "country": "China"
   },
   {
+    "name": "Taiyuan Institute of Technology",
+    "domains": ["tit.edu.cn"],
+    "web_pages": ["https://www.tit.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Shanxi"
+  },
+  {
     "web_pages": ["http://www.fzu.edu.cn/"],
     "name": "Fuzhou University",
     "alpha_two_code": "CN",
@@ -19343,6 +19351,14 @@
     "state-province": null,
     "domains": ["gdrtvu.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Taiyuan University of Science and Technology",
+    "domains": ["tyust.edu.cn"],
+    "web_pages": ["https://www.tyust.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Shanxi"
   },
   {
     "web_pages": ["http://www.gdufs.edu.cn/"],
@@ -19369,6 +19385,14 @@
     "country": "China"
   },
   {
+    "name": "Wuhan University of Science and Technology",
+    "domains": ["wust.edu.cn"],
+    "web_pages": ["https://www.wust.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Hubei"
+  },
+  {
     "web_pages": ["http://www.gsut.edu.cn/"],
     "name": "Gansu University of Technology",
     "alpha_two_code": "CN",
@@ -19391,6 +19415,14 @@
     "state-province": null,
     "domains": ["gxmu.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Xi'an Aeronautical University",
+    "domains": ["xaau.edu.cn"],
+    "web_pages": ["https://www.xaau.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Shaanxi"
   },
   {
     "web_pages": ["http://www.gxnu.edu.cn/"],
@@ -19417,6 +19449,14 @@
     "country": "China"
   },
   {
+    "name": "Xiamen University of Technology",
+    "domains": ["xmut.edu.cn"],
+    "web_pages": ["https://www.xmut.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Fujian"
+  },
+  {
     "web_pages": ["http://www.gxun.edu.cn/"],
     "name": "Guangxi University for Nationalities",
     "alpha_two_code": "CN",
@@ -19439,6 +19479,14 @@
     "state-province": null,
     "domains": ["gzhtcm.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Yancheng Institute of Technology",
+    "domains": ["ycit.edu.cn"],
+    "web_pages": ["https://www.ycit.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Jiangsu"
   },
   {
     "web_pages": ["http://www.gzhu.edu.cn/"],
@@ -19465,6 +19513,14 @@
     "country": "China"
   },
   {
+    "name": "Yantai Automobile Engineering Professional College",
+    "domains": ["ytqcvc.cn"],
+    "web_pages": ["http://www.ytqcvc.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Shandong"
+  },
+  {
     "web_pages": ["http://www.gzu.edu.cn/"],
     "name": "Guizhou University",
     "alpha_two_code": "CN",
@@ -19487,6 +19543,14 @@
     "state-province": null,
     "domains": ["hainu.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Zhaoqing University",
+    "domains": ["zqu.edu.cn"],
+    "web_pages": ["https://www.zqu.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Guangdong"
   },
   {
     "web_pages": ["http://www.hbafa.com/"],
@@ -19513,6 +19577,14 @@
     "country": "China"
   },
   {
+    "name": "Zhejiang University of Science and Technology",
+    "domains": ["zust.edu.cn"],
+    "web_pages": ["https://www.zust.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Zhejiang"
+  },
+  {
     "web_pages": ["http://www.hdpu.edu.cn/"],
     "name": "University of Petroleum (East China)",
     "alpha_two_code": "CN",
@@ -19535,6 +19607,14 @@
     "state-province": null,
     "domains": ["hebeiuniteduniversity.com"],
     "country": "China"
+  },
+  {
+    "name": "Zhengzhou Railway Vocational and Technical University",
+    "domains": ["zzrvtc.edu.cn"],
+    "web_pages": ["https://www.zzrvtc.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Henan"
   },
   {
     "web_pages": ["http://www.hebmu.edu.cn/"],
