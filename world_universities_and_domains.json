@@ -18601,6 +18601,14 @@
     "country": "China"
   },
   {
+    "name": "Anhui University of Science and Technology",
+    "domains": ["aust.edu.cn"],
+    "web_pages": ["https://www.aust.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Anhui"
+  },
+  {
     "web_pages": ["http://www.ahnu.edu.cn/"],
     "name": "Anhui Normal University",
     "alpha_two_code": "CN",
@@ -18623,6 +18631,14 @@
     "state-province": null,
     "domains": ["ahtcm.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Central South University of Forestry and Technology",
+    "domains": ["csuft.edu.cn"],
+    "web_pages": ["https://www.csuft.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Hunan"
   },
   {
     "web_pages": ["http://www.ahu.edu.cn/"],
@@ -18649,6 +18665,14 @@
     "country": "China"
   },
   {
+    "name": "Changchun University",
+    "domains": ["ccu.edu.cn"],
+    "web_pages": ["https://www.ccu.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Jilin"
+  },
+  {
     "web_pages": ["http://www.bfsu.edu.cn/"],
     "name": "Beijing Foreign Studies University",
     "alpha_two_code": "CN",
@@ -18671,6 +18695,14 @@
     "state-province": null,
     "domains": ["bisu.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Changsha University of Science and Technology",
+    "domains": ["csust.edu.cn"],
+    "web_pages": ["https://www.csust.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Hunan"
   },
   {
     "web_pages": ["http://www.bit.edu.cn/"],
@@ -18697,6 +18729,14 @@
     "country": "China"
   },
   {
+    "name": "Chongqing Jiaotong University",
+    "domains": ["cqjtu.edu.cn"],
+    "web_pages": ["https://www.cqjtu.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Chongqing"
+  },
+  {
     "web_pages": ["http://www.bjaeu.edu.cn/"],
     "name": "China Agriculture University East",
     "alpha_two_code": "CN",
@@ -18719,6 +18759,14 @@
     "state-province": null,
     "domains": ["bjmu.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Dalian Minzu University",
+    "domains": ["dlnu.edu.cn"],
+    "web_pages": ["https://www.dlnu.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Liaoning"
   },
   {
     "web_pages": ["http://www.bjpeu.edu.cn/"],
@@ -18745,6 +18793,14 @@
     "country": "China"
   },
   {
+    "name": "Dongguan University of Technology",
+    "domains": ["dgut.edu.cn"],
+    "web_pages": ["https://www.dgut.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Guangdong"
+  },
+  {
     "web_pages": ["http://www.blcu.edu.cn/"],
     "name": "Beijing Language and Culture University",
     "alpha_two_code": "CN",
@@ -18767,6 +18823,14 @@
     "state-province": null,
     "domains": ["bsu.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Fujian University of Technology",
+    "domains": ["fjut.edu.cn"],
+    "web_pages": ["https://www.fjut.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Fujian"
   },
   {
     "web_pages": ["http://www.buaa.edu.cn/"],
@@ -18793,6 +18857,14 @@
     "country": "China"
   },
   {
+    "name": "Guangxi Technological College of Machinery and Electricity",
+    "domains": ["gxcme.edu.cn"],
+    "web_pages": ["https://www.gxcme.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Guangxi"
+  },
+  {
     "web_pages": ["http://www.cafa.edu.cn/"],
     "name": "Central Academy of Fine Art",
     "alpha_two_code": "CN",
@@ -18815,6 +18887,14 @@
     "state-province": null,
     "domains": ["cau.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Guangxi University of Science and Technology",
+    "domains": ["gxust.edu.cn"],
+    "web_pages": ["https://www.gxust.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Guangxi"
   },
   {
     "web_pages": ["http://www.ccnu.edu.cn/"],
