@@ -21001,11 +21001,11 @@
     "country": "China"
   },
   {
-    "web_pages": ["http://www.tjpu.edu.cn/"],
-    "name": "Tianjin Polytechnic University",
+    "web_pages": ["https://www.tiangong.edu.cn/"],
+    "name": "Tiangong University",
     "alpha_two_code": "CN",
-    "state-province": null,
-    "domains": ["tjpu.edu.cn"],
+    "state-province": "Tianjin",
+    "domains": ["tiangong.edu.cn"],
     "country": "China"
   },
   {
@@ -21289,11 +21289,11 @@
     "country": "China"
   },
   {
-    "web_pages": ["http://www.xahu.edu.cn/"],
-    "name": "Xi'an Highway University",
+    "web_pages": ["https://www.chd.edu.cn/"],
+    "name": "Chang'an University",
     "alpha_two_code": "CN",
-    "state-province": null,
-    "domains": ["xahu.edu.cn"],
+    "state-province": "Shaanxi",
+    "domains": ["chd.edu.cn"],
     "country": "China"
   },
   {
@@ -28167,19 +28167,19 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-hildesheim.de/"],
-    "name": "Fachhochschule Hildesheim/Holzminden/Göttingen, Hochschule für angewandte Wissenschaft und Kunst",
+    "web_pages": ["https://www.hawk.de/"],
+    "name": "HAWK University of Applied Sciences and Arts",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-hildesheim.de"],
+    "state-province": "Lower Saxony",
+    "domains": ["hawk.de"],
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-hof.de/"],
-    "name": "Fachhochschule Hof",
+    "web_pages": ["https://www.hof-university.de/"],
+    "name": "Hof University of Applied Sciences",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-hof.de"],
+    "state-province": "Bavaria",
+    "domains": ["hof-university.de"],
     "country": "Germany"
   },
   {
@@ -28215,19 +28215,19 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-Kempten.de/"],
-    "name": "Fachhochschule Kempten, Hochschule für Technik und Wirtschaft",
+    "web_pages": ["https://www.hs-kempten.de/"],
+    "name": "Hochschule Kempten",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-kempten.de"],
+    "state-province": "Bavaria",
+    "domains": ["hs-kempten.de", "fh-kempten.de"],
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-kiel.de/"],
-    "name": "Fachhochschule Kiel",
+    "web_pages": ["https://www.haw-kiel.de/"],
+    "name": "Kiel University of Applied Sciences",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-kiel.de"],
+    "state-province": "Schleswig-Holstein",
+    "domains": ["haw-kiel.de", "fh-kiel.de"],
     "country": "Germany"
   },
   {
@@ -28255,11 +28255,11 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-konstanz.de/"],
-    "name": "Fachhochschule Konstanz, Hochschule für Technik, Wirtschaft und Gestaltung",
+    "web_pages": ["https://www.htwg-konstanz.de/"],
+    "name": "HTWG Konstanz University of Applied Sciences",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-konstanz.de"],
+    "state-province": "Baden-Württemberg",
+    "domains": ["htwg-konstanz.de", "fh-konstanz.de"],
     "country": "Germany"
   },
   {
@@ -28271,11 +28271,11 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-landshut.de/"],
-    "name": "Fachhochschule Landshut, Hochschule für Wirtschaft - Sozialwesen - Technik",
+    "web_pages": ["https://www.haw-landshut.de/"],
+    "name": "Landshut University of Applied Sciences",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-landshut.de"],
+    "state-province": "Bavaria",
+    "domains": ["haw-landshut.de", "fh-landshut.de"],
     "country": "Germany"
   },
   {
@@ -28431,11 +28431,11 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-offenburg.de/"],
-    "name": "Fachhochschule Offenburg, Hochschule für Technik und Wirtschaft",
+    "web_pages": ["https://www.hs-offenburg.de/"],
+    "name": "Offenburg University of Applied Sciences",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-offenburg.de"],
+    "state-province": "Baden-Württemberg",
+    "domains": ["hs-offenburg.de", "fh-offenburg.de"],
     "country": "Germany"
   },
   {
@@ -28463,11 +28463,11 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-pforzheim.de/"],
-    "name": "Fachhochschule Pforzheim, Hochschule für Gestaltung, Technik und Wirtschaft",
+    "web_pages": ["https://www.hs-pforzheim.de/"],
+    "name": "Hochschule Pforzheim",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-pforzheim.de"],
+    "state-province": "Baden-Württemberg",
+    "domains": ["hs-pforzheim.de", "fh-pforzheim.de"],
     "country": "Germany"
   },
   {
