@@ -144,6 +144,14 @@
     "state-province": null
   },
   {
+    "name": "ESTACA",
+    "domains": ["estaca.fr"],
+    "web_pages": ["https://www.estaca.fr/"],
+    "country": "France",
+    "alpha_two_code": "FR",
+    "state-province": null
+  },
+  {
     "name": "Bugema University",
     "domains": ["bugemauniv.ac.ug"],
     "web_pages": ["https://bugemauniv.ac.ug/"],
@@ -230,6 +238,14 @@
     "country": "France",
     "alpha_two_code": "FR",
     "state-province": null
+  },
+  {
+    "name": "SIGMA Clermont",
+    "domains": ["sigma-clermont.fr"],
+    "web_pages": ["https://www.sigma-clermont.fr/"],
+    "country": "France",
+    "alpha_two_code": "FR",
+    "state-province": "Auvergne-Rhône-Alpes"
   },
   {
     "web_pages": ["https://www.ac-paris.fr/"],
@@ -25209,6 +25225,14 @@
     "country": "Finland"
   },
   {
+    "name": "Tampere University of Applied Sciences",
+    "domains": ["tamk.fi"],
+    "web_pages": ["https://www.tamk.fi/"],
+    "country": "Finland",
+    "alpha_two_code": "FI",
+    "state-province": "Pirkanmaa"
+  },
+  {
     "web_pages": ["http://www.cou.fi/"],
     "name": "Central Ostrobothnia University of Applied Sciences",
     "alpha_two_code": "FI",
@@ -27703,6 +27727,14 @@
     "country": "Germany"
   },
   {
+    "name": "Aalen University of Applied Sciences",
+    "domains": ["hs-aalen.de"],
+    "web_pages": ["https://www.hs-aalen.de/"],
+    "country": "Germany",
+    "alpha_two_code": "DE",
+    "state-province": "Baden-Württemberg"
+  },
+  {
     "web_pages": ["http://www.akad.de/"],
     "name": "AKAD Hochschulen für Berufstätige, Fachhochschule Leipzig",
     "alpha_two_code": "DE",
@@ -27725,6 +27757,14 @@
     "state-province": null,
     "domains": ["augustana.de"],
     "country": "Germany"
+  },
+  {
+    "name": "Helmut Schmidt University",
+    "domains": ["hsu-hh.de"],
+    "web_pages": ["https://www.hsu-hh.de/"],
+    "country": "Germany",
+    "alpha_two_code": "DE",
+    "state-province": "Hamburg"
   },
   {
     "web_pages": ["http://www.bethel.de/"],
@@ -27751,6 +27791,14 @@
     "country": "Germany"
   },
   {
+    "name": "Hochschule Karlsruhe",
+    "domains": ["h-ka.de"],
+    "web_pages": ["https://www.h-ka.de/"],
+    "country": "Germany",
+    "alpha_two_code": "DE",
+    "state-province": "Baden-Württemberg"
+  },
+  {
     "web_pages": ["https://www.charite.de/"],
     "name": "Charité – Universitätsmedizin Berlin",
     "alpha_two_code": "DE",
@@ -27773,6 +27821,14 @@
     "state-province": null,
     "domains": ["dhv-speyer.de"],
     "country": "Germany"
+  },
+  {
+    "name": "Hochschule Niederrhein",
+    "domains": ["hs-niederrhein.de"],
+    "web_pages": ["https://www.hs-niederrhein.de/"],
+    "country": "Germany",
+    "alpha_two_code": "DE",
+    "state-province": "North Rhine-Westphalia"
   },
   {
     "web_pages": ["http://www.diploma.de/"],
@@ -27799,6 +27855,14 @@
     "country": "Germany"
   },
   {
+    "name": "Private Hochschule für Wirtschaft und Technik",
+    "domains": ["phwt.de"],
+    "web_pages": ["https://www.phwt.de/"],
+    "country": "Germany",
+    "alpha_two_code": "DE",
+    "state-province": "Lower Saxony"
+  },
+  {
     "web_pages": ["http://www.eba-muenchen.de/"],
     "name": "Europäische Betriebswirtschafts-Akademie",
     "alpha_two_code": "DE",
@@ -27821,6 +27885,14 @@
     "state-province": null,
     "domains": ["ecla.de"],
     "country": "Germany"
+  },
+  {
+    "name": "Ruhr West University of Applied Sciences",
+    "domains": ["hochschule-ruhr-west.de"],
+    "web_pages": ["https://www.hochschule-ruhr-west.de/"],
+    "country": "Germany",
+    "alpha_two_code": "DE",
+    "state-province": "North Rhine-Westphalia"
   },
   {
     "web_pages": ["http://www.efh-bochum.de/"],
@@ -30898,6 +30970,14 @@
     "state-province": null,
     "domains": ["agr.unideb.hu"],
     "country": "Hungary"
+  },
+  {
+    "name": "John von Neumann University",
+    "domains": ["nje.hu"],
+    "web_pages": ["https://nje.hu/"],
+    "country": "Hungary",
+    "alpha_two_code": "HU",
+    "state-province": "Bács-Kiskun"
   },
   {
     "web_pages": ["http://www.andrassyuni.hu/"],
