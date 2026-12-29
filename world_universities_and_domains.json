@@ -44328,6 +44328,14 @@
     "country": "Korea, Republic of"
   },
   {
+    "name": "Gyeongkuk National University",
+    "domains": ["gknu.ac.kr"],
+    "web_pages": ["https://www.gknu.ac.kr/"],
+    "country": "Korea, Republic of",
+    "alpha_two_code": "KR",
+    "state-province": "North Gyeongsang"
+  },
+  {
     "web_pages": ["http://www.andong.ac.kr/"],
     "name": "Andong National University",
     "alpha_two_code": "KR",
@@ -44350,6 +44358,14 @@
     "state-province": null,
     "domains": ["bu.ac.kr"],
     "country": "Korea, Republic of"
+  },
+  {
+    "name": "Hanyang Cyber University",
+    "domains": ["hycu.ac.kr"],
+    "web_pages": ["https://www.hycu.ac.kr/"],
+    "country": "Korea, Republic of",
+    "alpha_two_code": "KR",
+    "state-province": "Seoul"
   },
   {
     "web_pages": ["http://www.bnue.ac.kr/"],
@@ -48592,6 +48608,14 @@
     "country": "Mexico"
   },
   {
+    "name": "Instituto Tecnológico de Chihuahua",
+    "domains": ["itchihuahua.mx"],
+    "web_pages": ["https://itchihuahua.mx/"],
+    "country": "Mexico",
+    "alpha_two_code": "MX",
+    "state-province": "Chihuahua"
+  },
+  {
     "web_pages": ["http://bajio.delasalle.edu.mx/"],
     "name": "Universidad de La Salle, Bajío",
     "alpha_two_code": "MX",
@@ -50502,6 +50526,14 @@
     "state-province": null,
     "domains": ["eustatiusmed.edu"],
     "country": "Netherlands"
+  },
+  {
+    "name": "Avans University of Applied Sciences",
+    "domains": ["avans.nl"],
+    "web_pages": ["https://www.avans.nl/"],
+    "country": "Netherlands",
+    "alpha_two_code": "NL",
+    "state-province": "North Brabant"
   },
   {
     "web_pages": ["http://www.internationaluniversity-schoolofmedicine.org/"],
@@ -56232,6 +56264,14 @@
     "country": "Portugal"
   },
   {
+    "name": "Instituto Superior de Engenharia de Coimbra",
+    "domains": ["isec.pt"],
+    "web_pages": ["https://www.isec.pt/"],
+    "country": "Portugal",
+    "alpha_two_code": "PT",
+    "state-province": "Coimbra"
+  },
+  {
     "web_pages": ["http://www.enautica.pt/"],
     "name": "Escola Nautica Infante D. Henrique",
     "alpha_two_code": "PT",
@@ -56254,6 +56294,14 @@
     "state-province": null,
     "domains": ["eshte.pt"],
     "country": "Portugal"
+  },
+  {
+    "name": "Instituto Superior de Engenharia de Lisboa",
+    "domains": ["isel.pt"],
+    "web_pages": ["https://isel.pt/"],
+    "country": "Portugal",
+    "alpha_two_code": "PT",
+    "state-province": "Lisbon"
   },
   {
     "web_pages": ["http://www.europeanuniversity.pt/"],
@@ -57448,6 +57496,14 @@
     "country": "Russian Federation"
   },
   {
+    "name": "Cherepovets State University",
+    "domains": ["chsu.ru"],
+    "web_pages": ["https://www.chsu.ru/"],
+    "country": "Russian Federation",
+    "alpha_two_code": "RU",
+    "state-province": "Vologda Oblast"
+  },
+  {
     "web_pages": ["http://www.adygnet.ru/"],
     "name": "Adygeja State University",
     "alpha_two_code": "RU",
@@ -57472,6 +57528,14 @@
     "country": "Russian Federation"
   },
   {
+    "name": "South Ural State University",
+    "domains": ["susu.ru"],
+    "web_pages": ["https://www.susu.ru/"],
+    "country": "Russian Federation",
+    "alpha_two_code": "RU",
+    "state-province": "Chelyabinsk Oblast"
+  },
+  {
     "web_pages": ["http://www.agtu.ru/"],
     "name": "Arhangelsk State Technical University",
     "alpha_two_code": "RU",
@@ -57494,6 +57558,14 @@
     "state-province": null,
     "domains": ["amursu.ru"],
     "country": "Russian Federation"
+  },
+  {
+    "name": "Ural State University of Railway Transport",
+    "domains": ["usurt.ru"],
+    "web_pages": ["https://www.usurt.ru/"],
+    "country": "Russian Federation",
+    "alpha_two_code": "RU",
+    "state-province": "Sverdlovsk Oblast"
   },
   {
     "web_pages": ["http://www.aqua.sci-nnov.ru/"],
@@ -61598,6 +61670,14 @@
     "state-province": null,
     "domains": ["barcelonagse.eu"],
     "country": "Spain"
+  },
+  {
+    "name": "EUSS School of Engineering",
+    "domains": ["euss.cat"],
+    "web_pages": ["https://www.euss.cat/"],
+    "country": "Spain",
+    "alpha_two_code": "ES",
+    "state-province": "Catalonia"
   },
   {
     "web_pages": ["http://www.bircham.edu/"],
