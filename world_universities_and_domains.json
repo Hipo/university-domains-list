@@ -31636,6 +31636,14 @@
     "country": "India"
   },
   {
+    "name": "JSS Academy of Technical Education, Bengaluru",
+    "domains": ["jssateb.ac.in"],
+    "web_pages": ["https://www.jssateb.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
+  },
+  {
     "web_pages": ["http://www.nitj.ac.in/"],
     "name": "Dr. B. R. Ambedkar National Institute of Technology Jalandhar",
     "alpha_two_code": "IN",
@@ -31658,6 +31666,14 @@
     "state-province": null,
     "domains": ["bsauniv.ac.in"],
     "country": "India"
+  },
+  {
+    "name": "Jyothi Engineering College",
+    "domains": ["jecc.ac.in"],
+    "web_pages": ["https://www.jecc.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Kerala"
   },
   {
     "web_pages": ["http://www.bubhopal.nic.in/"],
@@ -31684,6 +31700,14 @@
     "country": "India"
   },
   {
+    "name": "KLE Technological University",
+    "domains": ["kletech.ac.in"],
+    "web_pages": ["https://www.kletech.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
+  },
+  {
     "web_pages": ["http://www.burdwanuniversity.ac.in/"],
     "name": "University of Burdwan",
     "alpha_two_code": "IN",
@@ -31706,6 +31730,14 @@
     "state-province": null,
     "domains": ["cau.org.in"],
     "country": "India"
+  },
+  {
+    "name": "Kakatiya Institute of Technology and Science, Warangal",
+    "domains": ["kitsw.ac.in"],
+    "web_pages": ["https://kitsw.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Telangana"
   },
   {
     "web_pages": ["http://www.ccsuniversity.ac.in/"],
@@ -31732,6 +31764,14 @@
     "country": "India"
   },
   {
+    "name": "Karmaveer Adv. Baburao Ganpatrao Thakare College of Engineering",
+    "domains": ["kbtcoe.org"],
+    "web_pages": ["https://kbtcoe.org/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
+  },
+  {
     "web_pages": ["http://www.christuniversity.in/"],
     "name": "Christ University",
     "alpha_two_code": "IN",
@@ -31754,6 +31794,14 @@
     "state-province": null,
     "domains": ["cife.edu.in"],
     "country": "India"
+  },
+  {
+    "name": "MIT Art, Design and Technology University",
+    "domains": ["mituniversity.ac.in"],
+    "web_pages": ["https://mituniversity.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.cihts.ac.in/"],
@@ -31780,6 +31828,14 @@
     "country": "India"
   },
   {
+    "name": "Madan Mohan Malaviya University of Technology",
+    "domains": ["mmmut.ac.in"],
+    "web_pages": ["https://www.mmmut.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Uttar Pradesh"
+  },
+  {
     "web_pages": ["http://www.cusat.ac.in/"],
     "name": "Cochin University of Science and Technology",
     "alpha_two_code": "IN",
@@ -31804,6 +31860,14 @@
     "country": "India"
   },
   {
+    "name": "Maharaja Agrasen Institute of Technology",
+    "domains": ["mait.ac.in"],
+    "web_pages": ["https://www.mait.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Delhi"
+  },
+  {
     "web_pages": ["http://www.darulhuda.com/"],
     "name": "Darul Huda Islamic University",
     "alpha_two_code": "IN",
@@ -31826,6 +31890,14 @@
     "state-province": null,
     "domains": ["davv.ac.in"],
     "country": "India"
+  },
+  {
+    "name": "Muffakham Jah College of Engineering and Technology",
+    "domains": ["mjcollege.ac.in"],
+    "web_pages": ["https://www.mjcollege.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Telangana"
   },
   {
     "web_pages": ["http://www.dbatechuni.org/"],
@@ -31882,6 +31954,14 @@
     "state-province": null,
     "domains": ["coeptech.ac.in"],
     "country": "India"
+  },
+  {
+    "name": "N. K. Orchid College of Engineering and Technology",
+    "domains": ["orchidengg.ac.in"],
+    "web_pages": ["https://www.orchidengg.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.dei.ac.in/"],
