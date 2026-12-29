@@ -50536,11 +50536,11 @@
     "country": "Netherlands"
   },
   {
-    "web_pages": ["http://www.dehaagsehogeschool.nl/"],
-    "name": "De Haagse Hogeschool",
+    "web_pages": ["https://www.thuas.com/"],
+    "name": "The Hague University of Applied Sciences",
     "alpha_two_code": "NL",
-    "state-province": null,
-    "domains": ["dehaagsehogeschool.nl"],
+    "state-province": "South Holland",
+    "domains": ["hhs.nl", "thuas.com", "dehaagsehogeschool.nl"],
     "country": "Netherlands"
   },
   {
@@ -55648,11 +55648,11 @@
     "country": "Poland"
   },
   {
-    "web_pages": ["http://www.pb.bialystok.pl/"],
-    "name": "Technical University of Bialystok",
+    "web_pages": ["https://www.pb.edu.pl/"],
+    "name": "Białystok University of Technology",
     "alpha_two_code": "PL",
-    "state-province": null,
-    "domains": ["pb.bialystok.pl"],
+    "state-province": "Podlaskie",
+    "domains": ["pb.edu.pl", "pb.bialystok.pl"],
     "country": "Poland"
   },
   {
@@ -55664,11 +55664,11 @@
     "country": "Poland"
   },
   {
-    "web_pages": ["http://www.pg.gda.pl/"],
-    "name": "Technical University of Gdansk",
+    "web_pages": ["https://www.pg.edu.pl/"],
+    "name": "Gdańsk University of Technology",
     "alpha_two_code": "PL",
-    "state-province": null,
-    "domains": ["pg.gda.pl"],
+    "state-province": "Pomeranian",
+    "domains": ["pg.edu.pl", "pg.gda.pl"],
     "country": "Poland"
   },
   {
@@ -55720,11 +55720,11 @@
     "country": "Poland"
   },
   {
-    "web_pages": ["http://www.prz.rzeszow.pl/"],
-    "name": "Technical University of Rzeszow",
+    "web_pages": ["https://www.prz.edu.pl/"],
+    "name": "Rzeszów University of Technology",
     "alpha_two_code": "PL",
-    "state-province": null,
-    "domains": ["prz.rzeszow.pl"],
+    "state-province": "Subcarpathian",
+    "domains": ["prz.edu.pl", "prz.rzeszow.pl"],
     "country": "Poland"
   },
   {
@@ -56600,11 +56600,11 @@
     "country": "Portugal"
   },
   {
-    "web_pages": ["http://www.ul.pt/"],
+    "web_pages": ["https://www.ulisboa.pt/"],
     "name": "Universidade de Lisboa",
     "alpha_two_code": "PT",
     "state-province": null,
-    "domains": ["ul.pt", "campus.ul.pt"],
+    "domains": ["ulisboa.pt", "ul.pt", "campus.ul.pt"],
     "country": "Portugal"
   },
   {
@@ -57560,11 +57560,11 @@
     "country": "Russian Federation"
   },
   {
-    "web_pages": ["http://www.bashedu.ru/"],
-    "name": "Bashkir State University",
+    "web_pages": ["https://uust.ru/"],
+    "name": "Ufa University of Science and Technology",
     "alpha_two_code": "RU",
-    "state-province": null,
-    "domains": ["bashedu.ru"],
+    "state-province": "Bashkortostan",
+    "domains": ["uust.ru", "bashedu.ru"],
     "country": "Russian Federation"
   },
   {
@@ -58448,11 +58448,11 @@
     "country": "Russian Federation"
   },
   {
-    "web_pages": ["http://www.miit.ru/"],
-    "name": "Moscow State University of Railway Transport",
+    "web_pages": ["https://miit.ru/"],
+    "name": "Russian University of Transport",
     "alpha_two_code": "RU",
-    "state-province": null,
-    "domains": ["miit.ru"],
+    "state-province": "Moscow",
+    "domains": ["rut-miit.ru", "miit.ru"],
     "country": "Russian Federation"
   },
   {
@@ -58864,11 +58864,11 @@
     "country": "Russian Federation"
   },
   {
-    "web_pages": ["http://www.pstu.ac.ru/"],
-    "name": "Perm State Technical University",
+    "web_pages": ["https://www.pstu.ru/"],
+    "name": "Perm National Research Polytechnic University",
     "alpha_two_code": "RU",
-    "state-province": null,
-    "domains": ["pstu.ac.ru"],
+    "state-province": "Perm Krai",
+    "domains": ["pstu.ru"],
     "country": "Russian Federation"
   },
   {
@@ -62112,11 +62112,11 @@
     "country": "Spain"
   },
   {
-    "web_pages": ["http://www.upco.es/"],
+    "web_pages": ["https://www.comillas.edu/"],
     "name": "Universidad Pontificia Comillas",
     "alpha_two_code": "ES",
-    "state-province": null,
-    "domains": ["upco.es"],
+    "state-province": "Madrid",
+    "domains": ["comillas.edu", "upco.es"],
     "country": "Spain"
   },
   {
