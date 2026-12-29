@@ -32148,6 +32148,14 @@
     "country": "India"
   },
   {
+    "name": "Rajiv Gandhi Institute of Technology, Kottayam",
+    "domains": ["rit.ac.in"],
+    "web_pages": ["https://www.rit.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Kerala"
+  },
+  {
     "web_pages": ["https://www.iumizoram.edu.in/"],
     "name": "ICFAI University, Mizoram",
     "alpha_two_code": "IN",
@@ -32170,6 +32178,14 @@
     "state-province": "Jharkhand",
     "domains": ["iujharkhand.edu.in"],
     "country": "India"
+  },
+  {
+    "name": "Ramaiah Institute of Technology",
+    "domains": ["msrit.edu"],
+    "web_pages": ["https://www.msrit.edu/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
   },
   {
     "web_pages": ["https://www.iunagaland.edu.in/"],
@@ -32196,6 +32212,14 @@
     "country": "India"
   },
   {
+    "name": "S. B. Jain Institute of Technology, Management and Research",
+    "domains": ["sbjit.edu.in"],
+    "web_pages": ["https://www.sbjit.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
+  },
+  {
     "web_pages": ["https://www.iuhimachal.edu.in/"],
     "name": "ICFAI University, Himachal Pradesh",
     "alpha_two_code": "IN",
@@ -32218,6 +32242,14 @@
     "state-province": null,
     "domains": ["igau.edu.in"],
     "country": "India"
+  },
+  {
+    "name": "Saintgits College of Engineering",
+    "domains": ["saintgits.org"],
+    "web_pages": ["https://saintgits.org/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Kerala"
   },
   {
     "web_pages": ["http://www.igidr.ac.in/"],
@@ -32244,6 +32276,14 @@
     "country": "India"
   },
   {
+    "name": "Sardar Patel College of Engineering",
+    "domains": ["spce.ac.in"],
+    "web_pages": ["https://www.spce.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
+  },
+  {
     "web_pages": ["http://www.iiita.com/"],
     "name": "Indian Institute of Information Technology Allahabad",
     "alpha_two_code": "IN",
@@ -32266,6 +32306,14 @@
     "state-province": "Delhi",
     "domains": ["iiitd.ac.in"],
     "country": "India"
+  },
+  {
+    "name": "Shoolini University",
+    "domains": ["shooliniuniversity.com"],
+    "web_pages": ["https://shooliniuniversity.com/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Himachal Pradesh"
   },
   {
     "web_pages": ["https://www.isquareit.edu.in/"],
@@ -32292,6 +32340,14 @@
     "country": "India"
   },
   {
+    "name": "Shri G. S. Institute of Technology and Science",
+    "domains": ["sgsits.ac.in"],
+    "web_pages": ["https://www.sgsits.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Madhya Pradesh"
+  },
+  {
     "web_pages": ["http://www.iimtrichy.ac.in/"],
     "name": "Indian Institute of Management, Tiruchirappalli",
     "alpha_two_code": "IN",
@@ -32314,6 +32370,14 @@
     "state-province": "Gujarat",
     "domains": ["iiitvadodara.ac.in"],
     "country": "India"
+  },
+  {
+    "name": "Siddaganga Institute of Technology",
+    "domains": ["sit.ac.in"],
+    "web_pages": ["https://www.sit.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
   },
   {
     "web_pages": ["http://iiitkota.ac.in/"],
@@ -32340,6 +32404,14 @@
     "country": "India"
   },
   {
+    "name": "Sinhgad College of Engineering",
+    "domains": ["sinhgad.edu"],
+    "web_pages": ["https://www.sinhgad.edu/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
+  },
+  {
     "web_pages": ["http://www.iitb.ac.in/"],
     "name": "Indian Institute of Technology, Bombay",
     "alpha_two_code": "IN",
@@ -32362,6 +32434,14 @@
     "state-province": "Gujarat",
     "domains": ["iitgn.ac.in"],
     "country": "India"
+  },
+  {
+    "name": "Srinivas Institute of Technology",
+    "domains": ["sitmng.ac.in"],
+    "web_pages": ["https://sitmng.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
   },
   {
     "web_pages": ["http://www.iitg.ernet.in/", "http://www.iitg.ac.in/"],
