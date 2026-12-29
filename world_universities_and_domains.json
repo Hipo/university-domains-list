@@ -19081,6 +19081,14 @@
     "country": "China"
   },
   {
+    "name": "Luoyang Institute of Science and Technology",
+    "domains": ["lit.edu.cn"],
+    "web_pages": ["https://www.lit.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Henan"
+  },
+  {
     "web_pages": ["http://www.cuc.edu.cn/"],
     "name": "Communication University of China",
     "alpha_two_code": "CN",
@@ -19103,6 +19111,14 @@
     "state-province": null,
     "domains": ["cufe.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Nanhang Jincheng College",
+    "domains": ["nhjcxy.edu.cn"],
+    "web_pages": ["https://nhjcxy.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Jiangsu"
   },
   {
     "web_pages": ["http://www.cugb.edu.cn/"],
@@ -19129,6 +19145,14 @@
     "country": "China"
   },
   {
+    "name": "Nanjing Institute of Technology",
+    "domains": ["njit.edu.cn"],
+    "web_pages": ["https://www.njit.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Jiangsu"
+  },
+  {
     "web_pages": ["http://www.cumt.edu.cn/"],
     "name": "China University of Mining Technology - Xuzhou",
     "alpha_two_code": "CN",
@@ -19151,6 +19175,14 @@
     "state-province": null,
     "domains": ["cupl.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Nanjing Tech University",
+    "domains": ["njtech.edu.cn"],
+    "web_pages": ["https://www.njtech.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Jiangsu"
   },
   {
     "web_pages": ["http://www.cyc.edu.cn/"],
@@ -19177,6 +19209,14 @@
     "country": "China"
   },
   {
+    "name": "North University of China",
+    "domains": ["nuc.edu.cn"],
+    "web_pages": ["https://www.nuc.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Shanxi"
+  },
+  {
     "web_pages": ["http://www.dlmu.edu.cn/"],
     "name": "Dalian Martime University",
     "alpha_two_code": "CN",
@@ -19199,6 +19239,14 @@
     "state-province": null,
     "domains": ["dlufl.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Qingdao University of Technology",
+    "domains": ["qut.edu.cn"],
+    "web_pages": ["https://qut.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Shandong"
   },
   {
     "web_pages": ["http://www.dlut.edu.cn/"],
@@ -19225,6 +19273,14 @@
     "country": "China"
   },
   {
+    "name": "Sanming University",
+    "domains": ["smxy.cn"],
+    "web_pages": ["https://www.smxy.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Fujian"
+  },
+  {
     "web_pages": ["http://www.ecnu.edu.cn/"],
     "name": "East China Normal University",
     "alpha_two_code": "CN",
@@ -19247,6 +19303,14 @@
     "state-province": null,
     "domains": ["emsfj.com"],
     "country": "China"
+  },
+  {
+    "name": "Shandong Jiaotong University",
+    "domains": ["sdjtu.edu.cn"],
+    "web_pages": ["https://www.sdjtu.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Shandong"
   },
   {
     "web_pages": ["http://www.fimmu.edu.cn/"],
@@ -19273,6 +19337,14 @@
     "country": "China"
   },
   {
+    "name": "Shenzhen Polytechnic University",
+    "domains": ["szpu.edu.cn"],
+    "web_pages": ["https://www.szpu.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Guangdong"
+  },
+  {
     "web_pages": ["http://www.fjnu.edu.cn/"],
     "name": "Fujian Normal University",
     "alpha_two_code": "CN",
@@ -19295,6 +19367,14 @@
     "state-province": null,
     "domains": ["fmmu.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Shenzhen Technology University",
+    "domains": ["sztu.edu.cn"],
+    "web_pages": ["https://www.sztu.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Guangdong"
   },
   {
     "web_pages": ["http://www.fosu.edu.cn/"],
