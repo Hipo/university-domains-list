@@ -64640,6 +64640,14 @@
     "country": "Thailand"
   },
   {
+    "name": "Chiangrai College",
+    "domains": ["crc.ac.th"],
+    "web_pages": ["https://www.crc.ac.th/"],
+    "country": "Thailand",
+    "alpha_two_code": "TH",
+    "state-province": "Chiang Rai"
+  },
+  {
     "web_pages": ["https://www.apiu.edu/"],
     "name": "Asia-Pacific International University",
     "alpha_two_code": "TH",
@@ -64664,6 +64672,14 @@
     "country": "Thailand"
   },
   {
+    "name": "Sisaket Technical College",
+    "domains": ["sisat.ac.th"],
+    "web_pages": ["https://www.sisat.ac.th/"],
+    "country": "Thailand",
+    "alpha_two_code": "TH",
+    "state-province": "Sisaket"
+  },
+  {
     "web_pages": ["https://www.au.edu/"],
     "name": "Assumption University of Thailand",
     "alpha_two_code": "TH",
@@ -64686,6 +64702,14 @@
     "state-province": "Chon Buri",
     "domains": ["buu.ac.th"],
     "country": "Thailand"
+  },
+  {
+    "name": "Thai-Nichi Institute of Technology",
+    "domains": ["tni.ac.th"],
+    "web_pages": ["https://www.tni.ac.th/"],
+    "country": "Thailand",
+    "alpha_two_code": "TH",
+    "state-province": "Bangkok"
   },
   {
     "web_pages": ["https://www.cmu.ac.th/"],
