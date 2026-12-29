@@ -31908,6 +31908,14 @@
     "country": "India"
   },
   {
+    "name": "Nitte Meenakshi Institute of Technology",
+    "domains": ["nmit.ac.in"],
+    "web_pages": ["https://www.nmit.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
+  },
+  {
     "web_pages": ["http://www.du.ac.in/"],
     "name": "University of Delhi",
     "alpha_two_code": "IN",
@@ -31930,6 +31938,14 @@
     "state-province": null,
     "domains": ["eiilmuniversity.ac.in"],
     "country": "India"
+  },
+  {
+    "name": "PES Modern College of Engineering",
+    "domains": ["moderncoe.edu.in"],
+    "web_pages": ["https://moderncoe.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.fatimacollege.net/"],
@@ -31956,6 +31972,14 @@
     "country": "India"
   },
   {
+    "name": "PSG Institute of Technology and Applied Research",
+    "domains": ["psgitech.ac.in"],
+    "web_pages": ["https://www.psgitech.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Tamil Nadu"
+  },
+  {
     "web_pages": ["http://www.ggu.ac.in/"],
     "name": "Guru Ghasidas University",
     "alpha_two_code": "IN",
@@ -31978,6 +32002,14 @@
     "state-province": null,
     "domains": ["gitam.edu"],
     "country": "India"
+  },
+  {
+    "name": "PVG's College of Engineering and Technology",
+    "domains": ["pvgcoet.ac.in"],
+    "web_pages": ["https://www.pvgcoet.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.gju.ernet.in/"],
@@ -32004,6 +32036,14 @@
     "country": "India"
   },
   {
+    "name": "Pillai College of Engineering",
+    "domains": ["pce.ac.in"],
+    "web_pages": ["https://www.pce.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
+  },
+  {
     "web_pages": ["http://www.government.ind.in/"],
     "name": "Global Open University , Nagaland",
     "alpha_two_code": "IN",
@@ -32026,6 +32066,14 @@
     "state-province": "Gujarat",
     "domains": ["gujaratuniversity.org.in"],
     "country": "India"
+  },
+  {
+    "name": "Pimpri Chinchwad College of Engineering",
+    "domains": ["pccoepune.com"],
+    "web_pages": ["https://www.pccoepune.com/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.gulbargauniversity.kar.nic.in/"],
@@ -32052,6 +32100,14 @@
     "country": "India"
   },
   {
+    "name": "Pimpri Chinchwad College of Engineering and Research",
+    "domains": ["pccoer.com"],
+    "web_pages": ["https://www.pccoer.com/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
+  },
+  {
     "web_pages": ["http://hau.ernet.in/"],
     "name": "CCS Haryana Agricultural University",
     "alpha_two_code": "IN",
@@ -32074,6 +32130,14 @@
     "state-province": null,
     "domains": ["hnbgu.ac.in"],
     "country": "India"
+  },
+  {
+    "name": "RV College of Engineering",
+    "domains": ["rvce.edu.in"],
+    "web_pages": ["https://www.rvce.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
   },
   {
     "web_pages": ["http://www.hnluraipur.com/"],
@@ -32100,6 +32164,14 @@
     "country": "India"
   },
   {
+    "name": "Rajarambapu Institute of Technology",
+    "domains": ["ritindia.edu"],
+    "web_pages": ["https://www.ritindia.edu/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
+  },
+  {
     "web_pages": ["http://www.iari.ernet.in/"],
     "name": "Indian Agricultural Research Institute",
     "alpha_two_code": "IN",
@@ -32122,6 +32194,14 @@
     "state-province": null,
     "domains": ["icfai.org"],
     "country": "India"
+  },
+  {
+    "name": "Rajendra Mane College of Engineering and Technology",
+    "domains": ["rmcet.com"],
+    "web_pages": ["https://www.rmcet.com/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["https://www.iudehradun.edu.in/"],
