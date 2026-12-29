@@ -32388,6 +32388,14 @@
     "country": "India"
   },
   {
+    "name": "St. Vincent Pallotti College of Engineering and Technology",
+    "domains": ["stvincentngp.edu.in"],
+    "web_pages": ["https://www.stvincentngp.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
+  },
+  {
     "web_pages": ["https://www.iitbhu.ac.in/"],
     "name": "Indian Institute of Technology (BHU) Varanasi",
     "alpha_two_code": "IN",
@@ -32410,6 +32418,14 @@
     "state-province": "Tamil Nadu",
     "domains": ["iitm.ac.in"],
     "country": "India"
+  },
+  {
+    "name": "TKM College of Engineering",
+    "domains": ["tkmce.ac.in"],
+    "web_pages": ["https://tkmce.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Kerala"
   },
   {
     "web_pages": ["https://itu.edu.pk/"],
@@ -32436,6 +32452,14 @@
     "country": "India"
   },
   {
+    "name": "The National Institute of Engineering, Mysuru",
+    "domains": ["nie.ac.in"],
+    "web_pages": ["https://nie.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
+  },
+  {
     "web_pages": ["http://www.iitp.ac.in/"],
     "name": "Indian Institute of Technology, Patna",
     "alpha_two_code": "IN",
@@ -32460,6 +32484,14 @@
     "country": "India"
   },
   {
+    "name": "VNR Vignana Jyothi Institute of Engineering and Technology",
+    "domains": ["vnrvjiet.ac.in"],
+    "web_pages": ["https://vnrvjiet.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Telangana"
+  },
+  {
     "web_pages": ["http://www.iksvv.com/"],
     "name": "University of Music and Fine Arts",
     "alpha_two_code": "IN",
@@ -32482,6 +32514,14 @@
     "state-province": null,
     "domains": ["indusuni.ac.in"],
     "country": "India"
+  },
+  {
+    "name": "Vidyavardhini's College of Engineering and Technology",
+    "domains": ["vcet.edu.in"],
+    "web_pages": ["https://vcet.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.integraluniversity.ac.in/"],
@@ -32548,6 +32588,14 @@
     "country": "India"
   },
   {
+    "name": "Vishwakarma Institute of Information Technology",
+    "domains": ["viit.ac.in"],
+    "web_pages": ["https://www.viit.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
+  },
+  {
     "web_pages": ["http://www.jadavpur.edu/"],
     "name": "Jadavpur University",
     "alpha_two_code": "IN",
@@ -32570,6 +32618,14 @@
     "state-province": null,
     "domains": ["jamiahamdard.edu"],
     "country": "India"
+  },
+  {
+    "name": "Vishwakarma Institute of Technology",
+    "domains": ["vit.edu"],
+    "web_pages": ["https://www.vit.edu/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.jammuvarsity.org/"],
@@ -38936,6 +38992,14 @@
     "country": "Japan"
   },
   {
+    "name": "Honda Technical College",
+    "domains": ["hondacollege.ac.jp"],
+    "web_pages": ["https://www.hondacollege.ac.jp/"],
+    "country": "Japan",
+    "alpha_two_code": "JP",
+    "state-province": null
+  },
+  {
     "web_pages": ["http://www.abu.ac.jp/"],
     "name": "Aichi Bunkyo University",
     "alpha_two_code": "JP",
@@ -38960,6 +39024,14 @@
     "country": "Japan"
   },
   {
+    "name": "Institute of Technologists",
+    "domains": ["iot.ac.jp"],
+    "web_pages": ["https://www.iot.ac.jp/"],
+    "country": "Japan",
+    "alpha_two_code": "JP",
+    "state-province": "Saitama"
+  },
+  {
     "web_pages": ["http://www.aichi-gakuin.ac.jp/"],
     "name": "Aichi Gakuin University",
     "alpha_two_code": "JP",
@@ -38982,6 +39054,14 @@
     "state-province": null,
     "domains": ["aichi-pu.ac.jp"],
     "country": "Japan"
+  },
+  {
+    "name": "National Institute of Technology, Numazu College",
+    "domains": ["numazu-ct.ac.jp"],
+    "web_pages": ["https://www.numazu-ct.ac.jp/"],
+    "country": "Japan",
+    "alpha_two_code": "JP",
+    "state-province": "Shizuoka"
   },
   {
     "web_pages": ["http://www.aichi-u.ac.jp/"],
