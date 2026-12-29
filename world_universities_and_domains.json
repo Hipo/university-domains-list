@@ -28287,11 +28287,11 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-lippe.de/"],
-    "name": "Fachhochschule Lippe",
+    "web_pages": ["https://www.th-owl.de/"],
+    "name": "Technische Hochschule Ostwestfalen-Lippe",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-lippe.de"],
+    "state-province": "North Rhine-Westphalia",
+    "domains": ["th-owl.de"],
     "country": "Germany"
   },
   {
@@ -28303,11 +28303,11 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-luebeck.de/"],
-    "name": "Fachhochschule Lübeck",
+    "web_pages": ["https://www.th-luebeck.de/"],
+    "name": "Technische Hochschule Lübeck",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-luebeck.de"],
+    "state-province": "Schleswig-Holstein",
+    "domains": ["th-luebeck.de", "fh-luebeck.de"],
     "country": "Germany"
   },
   {
@@ -28319,11 +28319,11 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-mannheim.de/"],
-    "name": "Fachhochschule Mannheim, Hochschule für Technik und Gestaltung",
+    "web_pages": ["https://www.th-mannheim.de/"],
+    "name": "Technische Hochschule Mannheim",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-mannheim.de"],
+    "state-province": "Baden-Württemberg",
+    "domains": ["th-mannheim.de"],
     "country": "Germany"
   },
   {
@@ -28407,11 +28407,11 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-nuernberg.de/"],
-    "name": "Georg-Simon-Ohm-Fachhochschule Nürnberg",
+    "web_pages": ["https://www.th-nuernberg.de/"],
+    "name": "Technische Hochschule Nürnberg Georg Simon Ohm",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-nuernberg.de"],
+    "state-province": "Bavaria",
+    "domains": ["th-nuernberg.de", "fh-nuernberg.de"],
     "country": "Germany"
   },
   {
@@ -28479,11 +28479,11 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-regensburg.de/"],
-    "name": "Fachhochschule Regensburg",
+    "web_pages": ["https://www.oth-regensburg.de/"],
+    "name": "Ostbayerische Technische Hochschule Regensburg",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-regensburg.de"],
+    "state-province": "Bavaria",
+    "domains": ["oth-regensburg.de", "fh-regensburg.de"],
     "country": "Germany"
   },
   {
@@ -28631,11 +28631,11 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-weingarten.de/"],
-    "name": "Fachhochschule Ravensburg-Weingarten",
+    "web_pages": ["https://www.rwu.de/"],
+    "name": "RWU Ravensburg-Weingarten University of Applied Sciences",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-weingarten.de"],
+    "state-province": "Baden-Württemberg",
+    "domains": ["rwu.de", "fh-weingarten.de"],
     "country": "Germany"
   },
   {
@@ -28679,11 +28679,11 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.fh-wuerzburg.de/"],
-    "name": "Fachhochschule Würzburg - Schweinfurt",
+    "web_pages": ["https://www.thws.de/"],
+    "name": "Technical University of Applied Sciences Würzburg-Schweinfurt",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["fh-wuerzburg.de"],
+    "state-province": "Bavaria",
+    "domains": ["thws.de", "fh-wuerzburg.de"],
     "country": "Germany"
   },
   {
@@ -29708,11 +29708,11 @@
     "country": "Germany"
   },
   {
-    "web_pages": ["http://www.uni-kl.de/"],
-    "name": "Universität Kaiserslautern",
+    "web_pages": ["https://www.rptu.de/"],
+    "name": "RPTU Kaiserslautern-Landau",
     "alpha_two_code": "DE",
-    "state-province": null,
-    "domains": ["uni-kl.de"],
+    "state-province": "Rhineland-Palatinate",
+    "domains": ["rptu.de", "uni-kl.de"],
     "country": "Germany"
   },
   {
@@ -31852,11 +31852,11 @@
     "country": "India"
   },
   {
-    "web_pages": ["http://www.dceonline.net/"],
-    "name": "Delhi College of Engineering (DCE)",
+    "web_pages": ["https://www.dtu.ac.in/"],
+    "name": "Delhi Technological University",
     "alpha_two_code": "IN",
     "state-province": "Delhi",
-    "domains": ["dceonline.net"],
+    "domains": ["dtu.ac.in", "dceonline.net"],
     "country": "India"
   },
   {
@@ -32516,11 +32516,11 @@
     "country": "India"
   },
   {
-    "web_pages": ["http://www.ismdhanbad.ac.in/"],
-    "name": "Indian School of Mines (ISM)",
+    "web_pages": ["https://www.iitism.ac.in/"],
+    "name": "Indian Institute of Technology (Indian School of Mines) Dhanbad",
     "alpha_two_code": "IN",
-    "state-province": null,
-    "domains": ["ismdhanbad.ac.in"],
+    "state-province": "Jharkhand",
+    "domains": ["iitism.ac.in", "ismdhanbad.ac.in"],
     "country": "India"
   },
   {
