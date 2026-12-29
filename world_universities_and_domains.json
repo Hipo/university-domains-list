@@ -272,6 +272,14 @@
     "country": "India"
   },
   {
+    "name": "Ajeenkya DY Patil University",
+    "domains": ["adypu.edu.in"],
+    "web_pages": ["https://www.adypu.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
+  },
+  {
     "web_pages": ["https://www.ashoka.edu.in/"],
     "name": "Ashoka University",
     "alpha_two_code": "IN",
@@ -314,6 +322,14 @@
     "state-province": "Punjab",
     "domains": ["davietjal.org"],
     "country": "India"
+  },
+  {
+    "name": "Atria University",
+    "domains": ["atriauniversity.edu.in"],
+    "web_pages": ["https://www.atriauniversity.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
   },
   {
     "web_pages": ["http://www.lpu.in/"],
@@ -370,6 +386,14 @@
     "state-province": null,
     "domains": ["somaiya.edu"],
     "country": "India"
+  },
+  {
+    "name": "BMS College of Engineering",
+    "domains": ["bmsce.ac.in"],
+    "web_pages": ["https://www.bmsce.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
   },
   {
     "web_pages": ["https://www.columbiasc.edu/"],
@@ -786,6 +810,14 @@
     "state-province": "Haryana",
     "domains": ["ncuindia.edu"],
     "country": "India"
+  },
+  {
+    "name": "Chaitanya Bharathi Institute of Technology",
+    "domains": ["cbit.ac.in"],
+    "web_pages": ["https://www.cbit.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Telangana"
   },
   {
     "web_pages": ["https://troy.edu/"],
@@ -3162,6 +3194,14 @@
     "state-province": "Gujarat",
     "domains": ["ddu.ac.in"],
     "country": "India"
+  },
+  {
+    "name": "Coimbatore Institute of Technology",
+    "domains": ["cit.edu.in"],
+    "web_pages": ["https://www.cit.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Tamil Nadu"
   },
   {
     "web_pages": ["http://www.dickinson.edu/"],
@@ -31276,6 +31316,14 @@
     "country": "India"
   },
   {
+    "name": "College of Engineering Trivandrum",
+    "domains": ["cet.ac.in"],
+    "web_pages": ["https://www.cet.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Kerala"
+  },
+  {
     "web_pages": ["http://www.aaidu.org/"],
     "name": "Allahabad Agricultural Institute, Deemed University",
     "alpha_two_code": "IN",
@@ -31298,6 +31346,14 @@
     "state-province": "Gujarat",
     "domains": ["ahduni.edu.in"],
     "country": "India"
+  },
+  {
+    "name": "Cummins College of Engineering for Women, Pune",
+    "domains": ["cumminscollege.org"],
+    "web_pages": ["https://www.cumminscollege.org/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.aiims.ac.in/"],
@@ -31324,6 +31380,14 @@
     "country": "India"
   },
   {
+    "name": "Dayananda Sagar Academy of Technology and Management",
+    "domains": ["dsatm.edu.in"],
+    "web_pages": ["https://dsatm.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
+  },
+  {
     "web_pages": ["http://www.alldunivpio.org/"],
     "name": "Allahabad University",
     "alpha_two_code": "IN",
@@ -31348,6 +31412,14 @@
     "country": "India"
   },
   {
+    "name": "Dayananda Sagar College of Engineering",
+    "domains": ["dsce.edu.in"],
+    "web_pages": ["https://www.dsce.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
+  },
+  {
     "web_pages": ["http://www.amity.edu/"],
     "name": "Amity University",
     "alpha_two_code": "IN",
@@ -31370,6 +31442,14 @@
     "state-province": null,
     "domains": ["amtuni.com"],
     "country": "India"
+  },
+  {
+    "name": "Dhole Patil College of Engineering",
+    "domains": ["dpcoepune.edu.in"],
+    "web_pages": ["https://dpcoepune.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.amu.ac.in/"],
