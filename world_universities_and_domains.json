@@ -48,6 +48,14 @@
     "state-province": "São Paulo"
   },
   {
+    "name": "Centro Universitário FEI",
+    "domains": ["fei.edu.br"],
+    "web_pages": ["https://fei.edu.br/"],
+    "country": "Brazil",
+    "alpha_two_code": "BR",
+    "state-province": "São Paulo"
+  },
+  {
     "name": "Hellenic College of Noah",
     "domains": ["noah.edu.gr"],
     "web_pages": ["https://noah.edu.gr/"],
@@ -120,6 +128,14 @@
     "state-province": null
   },
   {
+    "name": "Faculdade Horizontina",
+    "domains": ["fahor.com.br"],
+    "web_pages": ["https://www.fahor.com.br/"],
+    "country": "Brazil",
+    "alpha_two_code": "BR",
+    "state-province": "Rio Grande do Sul"
+  },
+  {
     "name": "West Herts College",
     "domains": ["student.westherts.ac.uk", "westherts.ac.uk"],
     "web_pages": ["https://westherts.ac.uk/"],
@@ -168,6 +184,14 @@
     "state-province": null
   },
   {
+    "name": "Federal University of Science and Innovation of Minas Gerais",
+    "domains": ["cefetmg.br"],
+    "web_pages": ["https://www.cefetmg.br/"],
+    "country": "Brazil",
+    "alpha_two_code": "BR",
+    "state-province": "Minas Gerais"
+  },
+  {
     "name": "Kharkiv National University",
     "domains": ["student.karazin.ua", "karazin.ua", "univer.kharkov.ua"],
     "web_pages": ["https://karazin.ua/", "http://www.univer.kharkov.ua/"],
@@ -198,6 +222,14 @@
     "country": "China",
     "alpha_two_code": "CN",
     "state-province": null
+  },
+  {
+    "name": "Anhui Polytechnic University",
+    "domains": ["ahpu.edu.cn"],
+    "web_pages": ["https://www.ahpu.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Anhui"
   },
   {
     "name": "Royal Holloway University of London",
@@ -10737,6 +10769,14 @@
     "country": "Algeria"
   },
   {
+    "name": "École Nationale Polytechnique d'Alger",
+    "domains": ["enp.edu.dz"],
+    "web_pages": ["https://www.enp.edu.dz/"],
+    "country": "Algeria",
+    "alpha_two_code": "DZ",
+    "state-province": "Algiers"
+  },
+  {
     "web_pages": ["http://www.umbb.dz/"],
     "name": "Université M'hamed Bouguerra de Boumerdes",
     "alpha_two_code": "DZ",
@@ -12527,6 +12567,14 @@
     "state-province": null,
     "domains": ["akbild.ac.at"],
     "country": "Austria"
+  },
+  {
+    "name": "Hochschule Campus Wien",
+    "domains": ["hcw.ac.at", "fh-campuswien.ac.at"],
+    "web_pages": ["https://hcw.ac.at/"],
+    "country": "Austria",
+    "alpha_two_code": "AT",
+    "state-province": "Vienna"
   },
   {
     "web_pages": ["http://www.boku.ac.at/"],
@@ -14985,6 +15033,14 @@
     "country": "Brazil"
   },
   {
+    "name": "Federal University of Science and Innovation of Rio de Janeiro",
+    "domains": ["cefet-rj.br"],
+    "web_pages": ["https://www.cefet-rj.br/"],
+    "country": "Brazil",
+    "alpha_two_code": "BR",
+    "state-province": "Rio de Janeiro"
+  },
+  {
     "web_pages": ["http://www.brazcubas.br/"],
     "name": "Universidade Braz Cubas",
     "alpha_two_code": "BR",
@@ -15007,6 +15063,14 @@
     "state-province": null,
     "domains": ["castelobranco.br"],
     "country": "Brazil"
+  },
+  {
+    "name": "Fluminense Federal Institute",
+    "domains": ["iff.edu.br"],
+    "web_pages": ["https://www.iff.edu.br/"],
+    "country": "Brazil",
+    "alpha_two_code": "BR",
+    "state-province": "Rio de Janeiro"
   },
   {
     "web_pages": ["http://www.claretiano.edu.br/"],
@@ -15033,6 +15097,14 @@
     "country": "Brazil"
   },
   {
+    "name": "SENAI CIMATEC University Center",
+    "domains": ["senaicimatec.com.br"],
+    "web_pages": ["https://www.senaicimatec.com.br/"],
+    "country": "Brazil",
+    "alpha_two_code": "BR",
+    "state-province": "Bahia"
+  },
+  {
     "web_pages": ["http://www.epm.br/"],
     "name": "Universidade Federal de São Paulo",
     "alpha_two_code": "BR",
@@ -15055,6 +15127,14 @@
     "state-province": null,
     "domains": ["faap.br"],
     "country": "Brazil"
+  },
+  {
+    "name": "Universidade Federal Rural do Semi-Árido",
+    "domains": ["ufersa.edu.br"],
+    "web_pages": ["https://ufersa.edu.br/"],
+    "country": "Brazil",
+    "alpha_two_code": "BR",
+    "state-province": "Rio Grande do Norte"
   },
   {
     "web_pages": ["http://www.faculdadescuritiba.br/"],
