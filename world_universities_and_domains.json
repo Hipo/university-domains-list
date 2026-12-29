@@ -33660,11 +33660,11 @@
     "country": "India"
   },
   {
-    "web_pages": ["http://www.sathyabamauniv.ac.in/"],
-    "name": "Sathyabama University",
+    "web_pages": ["https://www.sathyabama.ac.in/"],
+    "name": "Sathyabama Institute of Science and Technology",
     "alpha_two_code": "IN",
     "state-province": "Tamil Nadu",
-    "domains": ["sathyabamauniv.ac.in"],
+    "domains": ["sathyabama.ac.in"],
     "country": "India"
   },
   {
@@ -33860,11 +33860,11 @@
     "country": "India"
   },
   {
-    "web_pages": ["http://www.srmuniv.ac.in/"],
-    "name": "SRM Institute Of Science & Technology",
+    "web_pages": ["https://www.srmist.edu.in/"],
+    "name": "SRM Institute of Science and Technology",
     "alpha_two_code": "IN",
     "state-province": "Tamil Nadu",
-    "domains": ["srmuniv.ac.in"],
+    "domains": ["srmist.edu.in", "srmuniv.ac.in"],
     "country": "India"
   },
   {
@@ -38568,11 +38568,11 @@
     "country": "Italy"
   },
   {
-    "web_pages": ["http://www.unile.it/"],
-    "name": "University of Lecce",
+    "web_pages": ["https://www.unisalento.it/"],
+    "name": "Università del Salento",
     "alpha_two_code": "IT",
-    "state-province": null,
-    "domains": ["unile.it"],
+    "state-province": "Apulia",
+    "domains": ["unisalento.it", "unile.it"],
     "country": "Italy"
   },
   {
@@ -39544,11 +39544,11 @@
     "country": "Japan"
   },
   {
-    "web_pages": ["http://www.fukui-u.ac.jp/"],
-    "name": "Fukui University",
+    "web_pages": ["https://www.u-fukui.ac.jp/"],
+    "name": "University of Fukui",
     "alpha_two_code": "JP",
-    "state-province": null,
-    "domains": ["fukui-u.ac.jp"],
+    "state-province": "Fukui",
+    "domains": ["u-fukui.ac.jp"],
     "country": "Japan"
   },
   {
@@ -41248,11 +41248,11 @@
     "country": "Japan"
   },
   {
-    "web_pages": ["http://www.musashi-tech.ac.jp/"],
-    "name": "Musashi Institute of Technology",
+    "web_pages": ["https://www.tcu.ac.jp/"],
+    "name": "Tokyo City University",
     "alpha_two_code": "JP",
-    "state-province": null,
-    "domains": ["musashi-tech.ac.jp"],
+    "state-province": "Tokyo",
+    "domains": ["tcu.ac.jp"],
     "country": "Japan"
   },
   {
@@ -41800,11 +41800,11 @@
     "country": "Japan"
   },
   {
-    "web_pages": ["http://www.osaka-cu.ac.jp/"],
-    "name": "Osaka City University",
+    "web_pages": ["https://www.omu.ac.jp/"],
+    "name": "Osaka Metropolitan University",
     "alpha_two_code": "JP",
-    "state-province": null,
-    "domains": ["osaka-cu.ac.jp"],
+    "state-province": "Osaka",
+    "domains": ["omu.ac.jp", "osaka-cu.ac.jp"],
     "country": "Japan"
   },
   {
@@ -43016,11 +43016,11 @@
     "country": "Japan"
   },
   {
-    "web_pages": ["http://www.toyama-u.ac.jp/"],
-    "name": "Toyama University",
+    "web_pages": ["https://www.u-toyama.ac.jp/"],
+    "name": "University of Toyama",
     "alpha_two_code": "JP",
-    "state-province": null,
-    "domains": ["toyama-u.ac.jp"],
+    "state-province": "Toyama",
+    "domains": ["u-toyama.ac.jp"],
     "country": "Japan"
   },
   {
@@ -44448,11 +44448,11 @@
     "country": "Korea, Republic of"
   },
   {
-    "web_pages": ["http://www.chonbuk.ac.kr/"],
-    "name": "Chonbuk National University",
+    "web_pages": ["https://www.jbnu.ac.kr/"],
+    "name": "Jeonbuk National University",
     "alpha_two_code": "KR",
-    "state-province": null,
-    "domains": ["chonbuk.ac.kr"],
+    "state-province": "North Jeolla",
+    "domains": ["jbnu.ac.kr", "chonbuk.ac.kr"],
     "country": "Korea, Republic of"
   },
   {
@@ -44504,11 +44504,11 @@
     "country": "Korea, Republic of"
   },
   {
-    "web_pages": ["http://www.chungju.ac.kr/"],
-    "name": "Chung-Ju National University",
+    "web_pages": ["https://www.ut.ac.kr/"],
+    "name": "Korea National University of Transportation",
     "alpha_two_code": "KR",
-    "state-province": null,
-    "domains": ["chungju.ac.kr"],
+    "state-province": "North Chungcheong",
+    "domains": ["ut.ac.kr"],
     "country": "Korea, Republic of"
   },
   {
@@ -45552,11 +45552,11 @@
     "country": "Korea, Republic of"
   },
   {
-    "web_pages": ["http://www.kpu.ac.kr/"],
-    "name": "Korea Polytechnic University",
+    "web_pages": ["https://www.tukorea.ac.kr/"],
+    "name": "Tech University of Korea",
     "alpha_two_code": "KR",
-    "state-province": null,
-    "domains": ["kpu.ac.kr"],
+    "state-province": "Gyeonggi",
+    "domains": ["tukorea.ac.kr", "kpu.ac.kr"],
     "country": "Korea, Republic of"
   },
   {
