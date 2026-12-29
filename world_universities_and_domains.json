@@ -31396,6 +31396,14 @@
     "country": "India"
   },
   {
+    "name": "Dr. Ambedkar Institute of Technology",
+    "domains": ["drait.edu.in"],
+    "web_pages": ["https://www.drait.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Karnataka"
+  },
+  {
     "web_pages": ["http://www.annamalaiuniversity.ac.in/"],
     "name": "Annamalai University",
     "alpha_two_code": "IN",
@@ -31418,6 +31426,14 @@
     "state-province": "Tamil Nadu",
     "domains": ["annauniv.edu"],
     "country": "India"
+  },
+  {
+    "name": "Dr. D. Y. Patil Institute of Technology",
+    "domains": ["dypvp.edu.in"],
+    "web_pages": ["https://engg.dypvp.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.apsurewa.nic.in/"],
@@ -31444,6 +31460,14 @@
     "country": "India"
   },
   {
+    "name": "Dwarkadas J. Sanghvi College of Engineering",
+    "domains": ["djsce.ac.in"],
+    "web_pages": ["https://www.djsce.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
+  },
+  {
     "web_pages": ["http://www.ayurveduniversity.com/"],
     "name": "Gujarat Ayurved University",
     "alpha_two_code": "IN",
@@ -31466,6 +31490,14 @@
     "state-province": null,
     "domains": ["bamu.nic.in"],
     "country": "India"
+  },
+  {
+    "name": "Fr. Conceicao Rodrigues College of Engineering",
+    "domains": ["frcrce.ac.in"],
+    "web_pages": ["https://frcrce.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.banasthali.org/"],
@@ -31492,6 +31524,14 @@
     "country": "India"
   },
   {
+    "name": "Government College of Engineering Kannur",
+    "domains": ["gcek.ac.in"],
+    "web_pages": ["https://gcek.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Kerala"
+  },
+  {
     "web_pages": ["http://www.bbauindia.org/"],
     "name": "Babasaheb Bhimrao Ambedkar University",
     "alpha_two_code": "IN",
@@ -31514,6 +31554,14 @@
     "state-province": null,
     "domains": ["bdu.ernet.in"],
     "country": "India"
+  },
+  {
+    "name": "Government College of Engineering and Research, Avasari",
+    "domains": ["gcoeara.ac.in"],
+    "web_pages": ["https://www.gcoeara.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.becs.ac.in/"],
@@ -31540,6 +31588,14 @@
     "country": "India"
   },
   {
+    "name": "Indian Institute of Information Technology, Design and Manufacturing, Jabalpur",
+    "domains": ["iiitdmj.ac.in"],
+    "web_pages": ["https://www.iiitdmj.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Madhya Pradesh"
+  },
+  {
     "web_pages": ["http://www.bharathi.ernet.in/"],
     "name": "Bharathiar University",
     "alpha_two_code": "IN",
@@ -31562,6 +31618,14 @@
     "state-province": null,
     "domains": ["bharatividyapeeth.edu"],
     "country": "India"
+  },
+  {
+    "name": "Indira Gandhi Delhi Technical University for Women",
+    "domains": ["igdtuw.ac.in"],
+    "web_pages": ["https://www.igdtuw.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Delhi"
   },
   {
     "web_pages": ["http://www.bhavuni.edu/"],
@@ -31588,6 +31652,14 @@
     "country": "India"
   },
   {
+    "name": "J.C. Bose University of Science and Technology, YMCA",
+    "domains": ["jcboseust.ac.in"],
+    "web_pages": ["https://jcboseust.ac.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Haryana"
+  },
+  {
     "web_pages": ["http://bitmesraranchi.org/"],
     "name": "Birla Institute of Technology, Ranchi",
     "alpha_two_code": "IN",
@@ -31610,6 +31682,14 @@
     "state-province": null,
     "domains": ["bnmu.in"],
     "country": "India"
+  },
+  {
+    "name": "JSPM's Rajarshi Shahu College of Engineering",
+    "domains": ["jspmrscoe.edu.in"],
+    "web_pages": ["https://www.jspmrscoe.edu.in/"],
+    "country": "India",
+    "alpha_two_code": "IN",
+    "state-province": "Maharashtra"
   },
   {
     "web_pages": ["http://www.bput.org/"],
