@@ -18841,6 +18841,14 @@
     "country": "China"
   },
   {
+    "name": "Guangzhou Vocational University of Science and Technology",
+    "domains": ["gkd.edu.cn"],
+    "web_pages": ["http://www.gkd.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Guangdong"
+  },
+  {
     "web_pages": ["http://www.cdutcm.edu.cn/"],
     "name": "Chengdu University of Traditional Chinese Medicine",
     "alpha_two_code": "CN",
@@ -18863,6 +18871,14 @@
     "state-province": null,
     "domains": ["cfau.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Guilin University of Aerospace Technology",
+    "domains": ["guat.edu.cn"],
+    "web_pages": ["https://www.guat.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Guangxi"
   },
   {
     "web_pages": ["http://www.chinaacademyofart.com/"],
@@ -18889,6 +18905,14 @@
     "country": "China"
   },
   {
+    "name": "Hangzhou Dianzi University",
+    "domains": ["hdu.edu.cn"],
+    "web_pages": ["https://www.hdu.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Zhejiang"
+  },
+  {
     "web_pages": ["http://www.cncnc.edu.cn/"],
     "name": "Changchun Teachers College",
     "alpha_two_code": "CN",
@@ -18911,6 +18935,14 @@
     "state-province": null,
     "domains": ["cppsu.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Henan University of Science and Technology",
+    "domains": ["haust.edu.cn"],
+    "web_pages": ["https://www.haust.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Henan"
   },
   {
     "web_pages": ["http://www.cpu.edu.cn/"],
@@ -18937,6 +18969,14 @@
     "country": "China"
   },
   {
+    "name": "Henan University of Technology",
+    "domains": ["haut.edu.cn"],
+    "web_pages": ["https://www.haut.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Henan"
+  },
+  {
     "web_pages": ["http://www.cqgyzy.com/"],
     "name": "Chongqing Vocational College of Public Transportation",
     "alpha_two_code": "CN",
@@ -18959,6 +18999,14 @@
     "state-province": null,
     "domains": ["cqnu.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Hubei University of Arts and Science",
+    "domains": ["hbuas.edu.cn"],
+    "web_pages": ["https://www.hbuas.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Hubei"
   },
   {
     "web_pages": ["http://www.cqtcedu.com/"],
@@ -18985,6 +19033,14 @@
     "country": "China"
   },
   {
+    "name": "Hubei University of Automotive Technology",
+    "domains": ["huat.edu.cn"],
+    "web_pages": ["https://www.huat.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Hubei"
+  },
+  {
     "web_pages": ["http://www.cqupt.edu.cn/"],
     "name": "Chongqing University of Post and Telecommunications",
     "alpha_two_code": "CN",
@@ -19007,6 +19063,14 @@
     "state-province": null,
     "domains": ["cqut.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Hunan University of Science and Technology",
+    "domains": ["hnust.edu.cn"],
+    "web_pages": ["https://www.hnust.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Hunan"
   },
   {
     "web_pages": ["http://www.cqwu.net/"],
@@ -19033,6 +19097,14 @@
     "country": "China"
   },
   {
+    "name": "Jiangsu University",
+    "domains": ["ujs.edu.cn"],
+    "web_pages": ["https://www.ujs.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Jiangsu"
+  },
+  {
     "web_pages": ["http://www.csru.edu.cn/"],
     "name": "Changsha Railway University",
     "alpha_two_code": "CN",
@@ -19055,6 +19127,14 @@
     "state-province": null,
     "domains": ["csuep.edu.cn"],
     "country": "China"
+  },
+  {
+    "name": "Liaoning University of Technology",
+    "domains": ["lnut.edu.cn"],
+    "web_pages": ["https://www.lnut.edu.cn/"],
+    "country": "China",
+    "alpha_two_code": "CN",
+    "state-province": "Liaoning"
   },
   {
     "web_pages": ["http://www.ctbu.edu.cn/"],
