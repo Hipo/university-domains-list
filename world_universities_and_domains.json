@@ -39008,6 +39008,14 @@
     "country": "Japan"
   },
   {
+    "name": "National Institute of Technology, Toyota College",
+    "domains": ["toyota-ct.ac.jp"],
+    "web_pages": ["https://www.toyota-ct.ac.jp/"],
+    "country": "Japan",
+    "alpha_two_code": "JP",
+    "state-province": "Aichi"
+  },
+  {
     "web_pages": ["http://www.akeihou-u.ac.jp/"],
     "name": "Akita University of Economics and Law",
     "alpha_two_code": "JP",
@@ -39030,6 +39038,14 @@
     "state-province": null,
     "domains": ["andrew.ac.jp"],
     "country": "Japan"
+  },
+  {
+    "name": "Nihon Automobile College",
+    "domains": ["nats.ac.jp"],
+    "web_pages": ["https://www.nats.ac.jp/"],
+    "country": "Japan",
+    "alpha_two_code": "JP",
+    "state-province": "Chiba"
   },
   {
     "web_pages": ["http://www.aomoricgu.ac.jp/"],
@@ -39056,6 +39072,14 @@
     "country": "Japan"
   },
   {
+    "name": "Nissan Automobile Technical College",
+    "domains": ["nissan-gakuen.ac.jp"],
+    "web_pages": ["https://www.nissan-gakuen.ac.jp/"],
+    "country": "Japan",
+    "alpha_two_code": "JP",
+    "state-province": null
+  },
+  {
     "web_pages": ["http://www.apu.ac.jp/"],
     "name": "Ritsumeikan Asia Pacific University",
     "alpha_two_code": "JP",
@@ -39078,6 +39102,14 @@
     "state-province": null,
     "domains": ["asahikawa-u.ac.jp"],
     "country": "Japan"
+  },
+  {
+    "name": "Sanyo-Onoda City University",
+    "domains": ["socu.ac.jp"],
+    "web_pages": ["https://www.socu.ac.jp/"],
+    "country": "Japan",
+    "alpha_two_code": "JP",
+    "state-province": "Yamaguchi"
   },
   {
     "web_pages": ["https://asahikawa-nct.ac.jp/"],
@@ -39104,6 +39136,14 @@
     "country": "Japan"
   },
   {
+    "name": "Shizuoka Institute of Science and Technology",
+    "domains": ["sist.ac.jp"],
+    "web_pages": ["https://www.sist.ac.jp/"],
+    "country": "Japan",
+    "alpha_two_code": "JP",
+    "state-province": "Shizuoka"
+  },
+  {
     "web_pages": ["http://www.ashiya-u.ac.jp/"],
     "name": "Ashiya University",
     "alpha_two_code": "JP",
@@ -39126,6 +39166,14 @@
     "state-province": null,
     "domains": ["asu.ac.jp"],
     "country": "Japan"
+  },
+  {
+    "name": "Shizuoka Professional College of Automobile Technology",
+    "domains": ["kohka.ac.jp"],
+    "web_pages": ["https://kohka.ac.jp/"],
+    "country": "Japan",
+    "alpha_two_code": "JP",
+    "state-province": "Shizuoka"
   },
   {
     "web_pages": ["http://www.atomi.ac.jp/"],
@@ -39152,6 +39200,14 @@
     "country": "Japan"
   },
   {
+    "name": "Sojo University",
+    "domains": ["sojo-u.ac.jp"],
+    "web_pages": ["https://www.sojo-u.ac.jp/"],
+    "country": "Japan",
+    "alpha_two_code": "JP",
+    "state-province": "Kumamoto"
+  },
+  {
     "web_pages": ["http://www.azabu-u.ac.jp/"],
     "name": "Azabu University",
     "alpha_two_code": "JP",
@@ -39176,6 +39232,14 @@
     "country": "Japan"
   },
   {
+    "name": "Tokyo University of Science",
+    "domains": ["tus.ac.jp"],
+    "web_pages": ["https://www.tus.ac.jp/"],
+    "country": "Japan",
+    "alpha_two_code": "JP",
+    "state-province": "Tokyo"
+  },
+  {
     "web_pages": ["http://www.beppu-u.ac.jp/"],
     "name": "Beppu University",
     "alpha_two_code": "JP",
@@ -39198,6 +39262,14 @@
     "state-province": null,
     "domains": ["bukkyo-u.ac.jp"],
     "country": "Japan"
+  },
+  {
+    "name": "Toyota Nagoya Automobile College",
+    "domains": ["toyota-tcn.ac.jp"],
+    "web_pages": ["https://www.toyota-tcn.ac.jp/"],
+    "country": "Japan",
+    "alpha_two_code": "JP",
+    "state-province": "Aichi"
   },
   {
     "web_pages": ["http://www.bunka-wu.ac.jp/"],
@@ -43470,6 +43542,14 @@
     "state-province": null,
     "domains": ["aambfs.edu.eg"],
     "country": "Jordan"
+  },
+  {
+    "name": "Al Hussein Technical University",
+    "domains": ["htu.edu.jo"],
+    "web_pages": ["https://www.htu.edu.jo/"],
+    "country": "Jordan",
+    "alpha_two_code": "JO",
+    "state-province": "Amman"
   },
   {
     "web_pages": ["http://www.aabu.edu.jo/"],
